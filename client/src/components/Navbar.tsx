@@ -29,14 +29,17 @@ export function Navbar() {
     >
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex items-center justify-between">
-          <Link href="/" className="flex items-center space-x-2 group">
-            <div className="p-2 bg-primary rounded-lg group-hover:bg-primary/90 transition-colors">
-              <Rocket className="w-6 h-6 text-white" />
-            </div>
-            <span className="font-display font-bold text-2xl text-foreground tracking-tight">
-              Protrixx<span className="text-primary">.</span>
-            </span>
-          </Link>
+     <Link href="/" className="relative flex items-center space-x-2 group">
+  <div className="p-2 rounded-lg group-hover:bg-primary/90 transition-colors">
+    <img 
+      src="/logo.png" 
+      className="h-30 w-30 absolute top-1/2 -translate-y-1/2" 
+      alt="Logo" 
+    />
+    {/* Create a spacer div to maintain horizontal width since the image is now absolute */}
+    <div className="h-10 w-16" /> 
+  </div>
+</Link>
 
           {/* Desktop Nav */}
           <div className="hidden md:flex items-center space-x-8">
