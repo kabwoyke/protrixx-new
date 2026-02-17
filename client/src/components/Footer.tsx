@@ -1,5 +1,6 @@
 import { Link } from "wouter";
 import { Rocket, Twitter, Linkedin, Github, Mail } from "lucide-react";
+import { SiWhatsapp } from "react-icons/si";
 
 export function Footer() {
   return (
@@ -44,16 +45,16 @@ export function Footer() {
           <div>
             <h4 className="font-display font-bold mb-4">Connect</h4>
             <div className="flex space-x-4">
+              <a href="https://wa.me/254758262427" target="_blank" rel="noopener noreferrer" className="p-2 bg-muted rounded-full hover:bg-[#25D366] hover:text-white transition-all">
+                <SiWhatsapp className="w-4 h-4" />
+              </a>
               <a href="#" className="p-2 bg-muted rounded-full hover:bg-primary hover:text-white transition-all">
                 <Twitter className="w-4 h-4" />
               </a>
               <a href="#" className="p-2 bg-muted rounded-full hover:bg-primary hover:text-white transition-all">
                 <Linkedin className="w-4 h-4" />
               </a>
-              <a href="#" className="p-2 bg-muted rounded-full hover:bg-primary hover:text-white transition-all">
-                <Github className="w-4 h-4" />
-              </a>
-              <a href="mailto:hello@protrixx.com" className="p-2 bg-muted rounded-full hover:bg-primary hover:text-white transition-all">
+              <a href="mailto:protrixxtechsolutions@gmail.com" className="p-2 bg-muted rounded-full hover:bg-primary hover:text-white transition-all">
                 <Mail className="w-4 h-4" />
               </a>
             </div>

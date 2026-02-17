@@ -50,9 +50,9 @@ export default function Contact() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
             {[
-              { icon: Mail, title: "Email Us", content: "hello@protrixx.com" },
-              { icon: Phone, title: "Call Us", content: "+1 (555) 123-4567" },
-              { icon: MapPin, title: "Visit Us", content: "123 Tech Valley, CA" },
+              { icon: Mail, title: "Email Us", content: "protrixxtechsolutions@gmail.com" },
+              { icon: Phone, title: "Call Us", content: "0758262427" },
+              { icon: MapPin, title: "Visit Us", content: "Nairobi, Kenya" },
             ].map((item, i) => (
               <motion.div
                 key={i}
