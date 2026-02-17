@@ -1,6 +1,5 @@
 import type { Express } from "express";
 import type { Server } from "http";
-import { storage } from "./storage";
 import { insertContactInquirySchema } from "@shared/schema";
 import { z } from "zod";
 
@@ -8,8 +7,7 @@ export async function registerRoutes(httpServer: Server, app: Express) {
   app.post("/api/contact", async (req, res) => {
     try {
       const data = insertContactInquirySchema.parse(req.body);
-      const inquiry = await storage.createContactInquiry(data);
-      res.status(201).json(inquiry);
+      res.status(201).json({msg:"done"});
     } catch (error) {
       if (error instanceof z.ZodError) {
         res.status(400).json({ message: "Invalid input", errors: error.errors });
